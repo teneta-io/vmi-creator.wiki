@@ -4,8 +4,8 @@ This service provides an opportunity to create customized Virtual Machine Images
 ## Mission
 Provide a simple way to create Virtual Machine Images, that can be used on TENETA
 
-### Goal
-Solution with a Web Interface that provides an opportunity to choose the base cloud image, add an Cloud-Init script and get the result Image
+## Goal
+Solution with a Web Interface that provides an opportunity to choose the base cloud image, add a Cloud-Init script, and get the resulting Image
 
 ***
 
