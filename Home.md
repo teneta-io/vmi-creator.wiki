@@ -1,4 +1,4 @@
-# This repository provides an opportunity to create customized Virtual Machine Images from base images, such as [Ubuntu Cloud Images](https://cloud-images.ubuntu.com)
+# This service provides an opportunity to create customized Virtual Machine Images from base images, such as [Ubuntu Cloud Images](https://cloud-images.ubuntu.com)
 
 The simplest setup:
 1. Take the base cloud Ubuntu LTS image, create a Virtual Machine (VM) from it 
