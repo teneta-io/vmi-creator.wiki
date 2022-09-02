@@ -1,5 +1,10 @@
 # This service provides an opportunity to create customized Virtual Machine Images from base images, such as [Ubuntu Cloud Images](https://cloud-images.ubuntu.com)
 
+## Mission
+Provide a simple way to create Virtual Machine Images, that can be used on TENETA
+### Goal
+Solution with a Web Interface that provides an opportunity to choose the base cloud image, add an Cloud-Init script and get the result Image
+
 The simplest setup:
 1. Take the base cloud Ubuntu LTS image, create a Virtual Machine (VM) from it
 2. Deploy [Health Checker](https://github.com/teneta-io/healthchecker) service inside the VM
