@@ -1,4 +1,5 @@
-# This service provides an opportunity to create customized Virtual Machine Images from base images, such as [Ubuntu Cloud Images](https://cloud-images.ubuntu.com)
+# Virtual Machine Image creator
+This service provides an opportunity to create customized Virtual Machine Images from base images, such as [Ubuntu Cloud Images](https://cloud-images.ubuntu.com)
 
 ## Mission
 Provide a simple way to create Virtual Machine Images, that can be used on TENETA
